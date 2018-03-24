@@ -1,6 +1,6 @@
 Jikan is a PHP library which scrapes MyAnimeList for the data you command it to fetch. I started on this project Since early 2017 mainly because MyAnimeList didn't have a proper API of it's own and usually app developers had to invest their time making scrapers rather than focusing on their own apps. 
 
-So, in short, this will save you some Jikan.
+So, in short, this will save you some Jikan. [Get Started](https://github.com/jikan-me/jikan/wiki/Getting-Started)
 
 **I would like to thank [Sif](https://myanimelist.net/profile/ArtoriasMoreder) for graciously hosting the REST API.**
 If you're  looking for the REST Documentation, that's available [here](https://jikan.docs.apiary.io).
