@@ -5,4 +5,4 @@ So, in short, this will save you some Jikan.
 **I would like to thank [Sif](https://myanimelist.net/profile/ArtoriasMoreder) for graciously hosting the REST API.**
 If you're  looking for the REST Documentation, that's available [here](https://jikan.docs.apiary.io).
 
-**Noteworthy:** Jikan has 2 wrappers available at the moment in Python & Ruby. You can check them out [here](https://github.com/jikan-me/jikan#wrappers)
+**Noteworthy:** Jikan has 2 wrappers available at the moment in **Python** & **Ruby**. You can check them out [here](https://github.com/jikan-me/jikan#wrappers)
