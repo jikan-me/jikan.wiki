@@ -1,3 +1,6 @@
+# Disclaimer
+This documentation is a WIP
+
 # Table Of Contents
 - Installation
 - Usage
