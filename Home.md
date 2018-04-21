@@ -6,9 +6,13 @@ Development started early 2017 because MyAnimeList doesn't have a modern and pro
 
 Jikan will, save you some _Jikan_. ;)
 
+## JikanPHP
+1. `composer require jikan-me/jikan`
+2. **[Documentation](https://github.com/jikan-me/jikan/wiki/PHP-Documentation)**
+
 
 ## REST API
-If you don't want to handle PHP, you're in luck. Jikan has its' own RESTful API - [GET STARTED](https://jikan.docs.apiary.io).
+If you don't want to handle PHP, you're in luck. Jikan has its' own RESTful API - **[GET STARTED](https://jikan.docs.apiary.io)**.
 
 ## Wrappers
 Jikan has the following wrappers developed by contributors
