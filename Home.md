@@ -8,7 +8,8 @@ Jikan will, save you some _Jikan_. ;)
 
 ## JikanPHP
 1. `composer require jikan-me/jikan`
-2. **[Documentation](https://github.com/jikan-me/jikan/wiki/PHP-Documentation)**
+2. **[Documentation](https://jikan.moe/docs)**
+3. **[Schema](http://jikan.moe/docs#schema-section)**
 
 
 ## REST API
